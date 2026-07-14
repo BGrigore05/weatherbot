@@ -9,8 +9,8 @@ from aiogram.types import ReplyKeyboardMarkup, KeyboardButton
 from aiohttp import web  # Для создания микро-сервера под Render
 
 # Получаем токены из переменных окружения (для безопасности)
-TELEGRAM_TOKEN = os.getenv("8853691362:AAGyixy8bC3sPEb3GZHIMlSWP8mNOuWroPE")
-WEATHER_API_KEY = os.getenv("32ff52b45d62d27ca576825372323733")
+TELEGRAM_TOKEN = "8853691362:AAGyixy8bC3sPEb3GZHIMlSWP8mNOuWroPE"
+WEATHER_API_KEY = "32ff52b45d62d27ca576825372323733"
 
 DEFAULT_CITY = "Rîșcani"
 
